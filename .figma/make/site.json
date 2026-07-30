@@ -1,0 +1,10 @@
+{
+  "description": "Explore and discover cozy cafés and hidden food gems with filters for budget, vibe, and categories, plus favorites and random recommendations.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
