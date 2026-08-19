@@ -3,7 +3,6 @@ import type { Category, Budget, VibeTag, Page, Place } from './types';
 import { CATEGORY_META, BUDGET_META, VIBE_META } from './types';
 import { PLACES } from './data';
 import PlaceCard from './components/PlaceCard';
-import FiltersBar from './components/FiltersBar';
 
 // ─── Navbar ───────────────────────────────────────────────────────────────────
 
@@ -209,42 +208,23 @@ function EditorsPick({
 
 // ─── Hero ─────────────────────────────────────────────────────────────────────
 
-function Hero({ onSearch, onRandom }: { onSearch: (v: string) => void; onRandom: () => void }) {
-  const [val, setVal] = useState('');
-
+function Hero() {
   return (
     <section className="hero-pattern py-16 md:py-24 px-4 text-center">
       <p className="text-sm font-semibold tracking-widest text-sage dark:text-sage-light uppercase mb-4">
         🌿 Davao City
       </p>
+
       <h1 className="font-display font-bold text-4xl md:text-6xl text-ink dark:text-d-text leading-[1.1] mb-4 max-w-2xl mx-auto">
-        Find your next<br />
+        Find your next
+        <br />
         <em className="text-sage not-italic">cozy spot</em> in Davao
       </h1>
-      <p className="text-ink-light dark:text-d-muted text-lg mb-10 max-w-lg mx-auto">
-        Matcha cafés, hidden coffee shops, and little food gems — curated for people who take their aesthetics seriously.
+
+      <p className="text-ink-light dark:text-d-muted text-lg max-w-lg mx-auto">
+        Matcha cafés, hidden coffee shops, and little food gems — curated for
+        people who take their aesthetics seriously.
       </p>
-      <div className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
-        <div className="relative flex-1">
-          <span className="absolute left-4 top-1/2 -translate-y-1/2 text-muted dark:text-d-muted pointer-events-none">🔍</span>
-          <input
-            type="text"
-            value={val}
-            onChange={(e) => {
-              setVal(e.target.value);
-              onSearch(e.target.value);
-            }}
-            placeholder="Search a place..."
-            className="w-full pl-11 pr-4 py-3.5 rounded-xl border border-border dark:border-d-border bg-warm/80 dark:bg-d-card/80 backdrop-blur-sm text-ink dark:text-d-text placeholder:text-muted dark:placeholder:text-d-muted focus:outline-none focus:ring-2 focus:ring-sage/40 transition shadow-sm"
-          />
-        </div>
-        <button
-          onClick={onRandom}
-          className="px-5 py-3.5 rounded-xl bg-blush hover:bg-blush-hover text-white font-bold transition-colors shadow-sm shrink-0"
-        >
-          ✨ Surprise me
-        </button>
-      </div>
     </section>
   );
 }
@@ -359,10 +339,6 @@ function PlacesGrid({
 export default function App() {
   const [page, setPage] = useState<Page>('home');
   const [dark, setDark] = useState(false);
-  const [search, setSearch] = useState('');
-  const [activeCategory, setActiveCategory] = useState<Category | 'all'>('all');
-  const [activeBudget, setActiveBudget] = useState<Budget | 'all'>('all');
-  const [activeVibes, setActiveVibes] = useState<VibeTag[]>([]);
   const [favorites, setFavorites] = useState<Set<string>>(() => {
     try {
       const stored = localStorage.getItem('dvo-favorites');
@@ -400,34 +376,34 @@ export default function App() {
   };
 
   const navigateTo = (p: Page) => {
-    setPage(p);
-    setSearch('');
-    setActiveVibes([]);
-    setActiveBudget('all');
-    if (p !== 'home' && p !== 'favorites') {
-      setActiveCategory(p as Category);
-    } else {
-      setActiveCategory('all');
-    }
-    document.getElementById('scroll-root')?.scrollTo({ top: 0, behavior: 'smooth' });
-  };
+  setPage(p);
 
-  const vibeToggle = (v: VibeTag) => {
-    setActiveVibes((prev) =>
-      prev.includes(v) ? prev.filter((x) => x !== v) : [...prev, v]
-    );
-  };
+  document.getElementById('scroll-root')?.scrollTo({
+    top: 0,
+    behavior: 'smooth',
+  });
+};
 
-  const filteredPlaces = useMemo(() => {
-    return PLACES.filter((p) => {
-      if (page === 'favorites' && !favorites.has(p.id)) return false;
-      if (activeCategory !== 'all' && p.category !== activeCategory) return false;
-      if (activeBudget !== 'all' && p.budget !== activeBudget) return false;
-      if (search && !p.name.toLowerCase().includes(search.toLowerCase())) return false;
-      if (activeVibes.length > 0 && !activeVibes.every((v) => p.vibes.includes(v))) return false;
-      return true;
-    });
-  }, [page, favorites, activeCategory, activeBudget, search, activeVibes]);
+  
+const filteredPlaces = useMemo(() => {
+  if (page === 'favorites') {
+    return PLACES.filter((p) => favorites.has(p.id));
+  }
+
+  if (page === 'matcha') {
+    return PLACES.filter((p) => p.category === 'matcha');
+  }
+
+  if (page === 'coffee') {
+    return PLACES.filter((p) => p.category === 'coffee');
+  }
+
+  if (page === 'food') {
+    return PLACES.filter((p) => p.category === 'food');
+  }
+
+  return PLACES;
+}, [page, favorites]);
 
   const pageTitle: Record<Page, string> = {
     home: 'All Spots',
@@ -453,8 +429,7 @@ export default function App() {
       {page === 'home' && (
         <>
           <Hero
-            onSearch={(v) => { setSearch(v); }}
-            onRandom={handleRandom}
+            
           />
           <EditorsPick
             place={editorsPick}
@@ -488,20 +463,7 @@ export default function App() {
           </div>
         )}
 
-        <div className="mb-8">
-          <FiltersBar
-            search={search}
-            onSearch={setSearch}
-            activeCategory={activeCategory}
-            onCategory={setActiveCategory}
-            activeBudget={activeBudget}
-            onBudget={setActiveBudget}
-            activeVibes={activeVibes}
-            onVibeToggle={vibeToggle}
-            onRandom={handleRandom}
-            resultCount={filteredPlaces.length}
-          />
-        </div>
+       
 
         <PlacesGrid
           places={filteredPlaces}
