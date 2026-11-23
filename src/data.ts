@@ -1,155 +1,416 @@
 import type { Place } from './types';
+import oobCafe from './assets/oob.jfif';
+import prelayaCafe from './assets/cafe-prelaya.jfif';
+import headspaceCafe from './assets/headspace.jfif';
+import curbside from './assets/curbside.jfif';
+import bloomCoffee from './assets/bloom.jfif';
+import matcha from './assets/&matcha.jfif';
+import goodOne from './assets/good-one.jfif';
+import steepKohi from './assets/steep.jfif';
+import hyggeCafe from './assets/hygge.jfif';
+import lausCafe from './assets/laus.jfif';
+import JhGarden from './assets/JH-Garden.jfif';
+import kantoTorres from './assets/torres.jfif';
+import gardenByTheBay from './assets/gardenbay.jfif';
+import kitchen495 from './assets/kitchen.jfif';
+import christianitea from './assets/christianitea.jfif';
+import crazyBite from './assets/crazybite.jfif';
+import tola from './assets/tola.jfif';
+import keepsakes from './assets/keepsakes.jfif';
+import rooftop from './assets/rooftop.jfif';
+import pixelDinner from './assets/pixel-dinner.jfif';
+import bmac from './assets/bmac.jfif';
+import tacoDash from './assets/taco-dash.jfif';
+import jgaa from './assets/jgaa.jfif';
+import delicakes from './assets/delicakes.jfif';
+import huckleberry from './assets/huckleberry.jfif';
 
 export const PLACES: Place[] = [
   {
-    id: 'the-glasshouse',
-    name: 'The Glasshouse',
+    id: 'hygge-cafe',
+    name: 'Hygge Café',
     category: 'coffee',
     budget: '200-500',
-    hours: '7:00 AM – 10:00 PM',
-    description: 'Floor-to-ceiling windows bathe every table in golden afternoon light. Order the honey oat flat white and stay until sunset — it never disappoints.',
-    vibes: ['aesthetic', 'date', 'sunset'],
-    image: 'https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=600&h=400&fit=crop&auto=format',
+    hours: '8:00 AM – 12:00 AM',
+    description: 'A cozy Davao coffee shop known for coffee drinks and a relaxed atmosphere, with a late-night schedule that suits casual meetups and coffee runs.',
+    image: hyggeCafe,
+    editorsPick: true,
+     branches: [
+    {
+      name: 'Juna Branch',
+      address: 'Juna Avenue, Matina (beside Lispher Inn), Davao City',
+      hours: '24/7',
+    },
+    {
+      name: 'Juan Luna Branch',
+      address: 'Juan Luna St. corner Juan dela Cruz St., Davao City',
+      hours: '24/7',
+    },
+    {
+      name: 'Jacinto Branch',
+      address: ' Emilio Jacinto St., Poblacion District (beside Kisom Atelier), Davao City',
+      hours: '8:00 AM – 1:00 AM',
+    },
+  ],
+  },
+  {
+    id: 'oob-cafe',
+    name: 'Out of Boredom',
+    category: 'matcha',
+    budget: '200-500',
+    hours: '11:00 AM – 9:00 PM',
+    description: 'A Japanese-inspired coffee and matcha spot in Doña Vicenta, suited for relaxed drinks and casual café visits.',
+    image: oobCafe,
     editorsPick: true,
   },
   {
-    id: 'bloom-cafe',
-    name: 'Bloom Café',
-    category: 'matcha',
-    budget: '200-500',
-    hours: '8:00 AM – 9:00 PM',
-    description: 'A lush garden café hidden behind a wooden gate in Damosa. Ceremonial-grade matcha lattes and pressed flower decor you\'ll want to photograph.',
-    vibes: ['aesthetic', 'wifi', 'study'],
-    image: 'https://images.unsplash.com/photo-1515823064-d6e0c04616a7?w=600&h=400&fit=crop&auto=format',
-  },
-  {
-    id: 'mochi-and-more',
-    name: 'Mochi & More',
+    id: 'JH-Garden',
+    name: 'JH Garden Matina',
     category: 'food',
-    budget: 'under200',
-    hours: '10:00 AM – 7:00 PM',
-    description: 'Tiny, cool pastry nook serving mochi donuts, ube tarts, and brown butter cookies fresh out of the oven. Small space, huge queue.',
-    vibes: ['aesthetic', 'aircon'],
-    image: 'https://images.unsplash.com/photo-1633435899986-8b95df62461d?w=600&h=400&fit=crop&auto=format',
-  },
-  {
-    id: 'sage-and-sip',
-    name: 'Sage & Sip',
-    category: 'matcha',
     budget: '500plus',
-    hours: '9:00 AM – 9:00 PM',
-    description: "Davao's most intentional matcha bar. Every drink is a slow ceremony — choose your origin, your milk, your mood. Worth every peso.",
-    vibes: ['date', 'aesthetic', 'outlets', 'aircon'],
-    image: 'https://images.unsplash.com/photo-1749280447307-31a68eb38673?w=600&h=400&fit=crop&auto=format',
+    hours: '24 Hours',
+    description: 'A garden-style restaurant and café with a nature-filled setting, known for Filipino and comfort-food dishes and a relaxed atmosphere.',
+    image: JhGarden,
   },
   {
-    id: 'common-ground',
-    name: 'Common Ground',
-    category: 'coffee',
-    budget: 'under200',
-    hours: '7:00 AM – 11:00 PM',
-    description: 'A study-friendly space beloved by students and freelancers. Bottomless drip coffee, fast Wi-Fi, and a row of power outlets for just ₱120.',
-    vibes: ['wifi', 'study', 'outlets', 'aircon'],
-    image: 'https://images.unsplash.com/photo-1542181961-9590d0c79dab?w=600&h=400&fit=crop&auto=format',
-  },
-  {
-    id: 'petal-cafe',
-    name: 'Petal Café',
+    id: '&-matcha',
+    name: '&matcha',
     category: 'matcha',
     budget: '200-500',
-    hours: '9:00 AM – 8:00 PM',
-    description: 'Dried flower wreaths hang from driftwood ceilings and the light always feels golden. Their hojicha latte is almost too pretty to drink.',
-    vibes: ['aesthetic', 'date', 'sunset'],
-    image: 'https://images.unsplash.com/photo-1582785513054-8d1bf9d69c1a?w=600&h=400&fit=crop&auto=format',
+    hours: '12:00 PM – 7:00 PM',
+    description: "Davao's most intentional matcha bar. Every drink is a slow ceremony — choose your origin, your milk, your mood. Worth every peso.",
+    image: matcha,
+
+    branches: [
+    {
+      name: 'Cabaguio Branch',
+      address: '2nd Floor, Don Dionisio Complex, J.P. Cabaguio Ave., Agdao, Davao City',
+      hours: '12:00 PM – 7:00 PM',
+    },
+    {
+      name: 'Three Yards Branch',
+      address: 'Three Yards, Casiana V.A. St., Juna Subdivision, Matina, Davao City',
+      hours: '12:00 PM – 7:00 PM',
+    },
+  ],
   },
   {
-    id: 'the-corner-spot',
-    name: 'The Corner Spot',
+    id: 'headspace-cafe',
+    name: 'HeadSpace Café',
+    category: 'coffee',
+    budget: '200-500',
+    hours: '7:00 AM – 11:00 PM',
+    description: 'A café in Poblacion that offers coffee and a comfortable space for studying, working, or meeting friends.',
+    image: headspaceCafe,
+
+     branches: [
+    {
+      name: 'Dela Cruz Branch',
+      address: 'J. Dela Cruz St, Barangay 29-C, Poblacion District, Davao City',
+      hours: '8:00 AM – 12:00 AM',
+    },
+    {
+      name: 'Bajada Branch',
+      address: 'J.P Laurel Ave, Bajada, Davao City',
+      hours: '8:00 AM – 12:00 AM',
+    },
+  ],
+    
+  },
+  {
+    id: 'garden-by-the-bay',
+    name: 'Garden by the Bay',
     category: 'food',
-    budget: 'under200',
+    budget: '500plus',
     hours: '8:00 AM – 6:00 PM',
     description: 'Sandwiches built with local ingredients and homemade spreads. The tuna melt on sourdough is the best ₱130 you\'ll spend in Davao.',
-    vibes: ['wifi', 'study'],
-    image: 'https://images.unsplash.com/photo-1698036388424-502ebf25cab4?w=600&h=400&fit=crop&auto=format',
+    image: gardenByTheBay,
   },
   {
-    id: 'rooted',
-    name: 'Rooted',
+    id: 'curbside-cafe',
+    name: 'Curbside Café',
     category: 'coffee',
     budget: '200-500',
     hours: '8:00 AM – 10:00 PM',
-    description: 'Earthy terracotta walls and trailing pothos everywhere. Their batch brew cold coffee is dangerously smooth, and the playlist never misses.',
-    vibes: ['aesthetic', 'wifi', 'outlets', 'aircon'],
-    image: 'https://images.unsplash.com/photo-1551887196-72e32bfc7bf3?w=600&h=400&fit=crop&auto=format',
+    description: 'A specialty coffee shop in Paseo Uno with a relaxed café atmosphere and a focus on coffee and casual visits.',
+    image: curbside,
+
+     branches: [
+    {
+      name: 'Marfori Branch',
+      address: 'Paseo Uno, Ruby St., Marfori Heights, Davao City',
+      hours: '7:00 AM – 8:00 PM',
+    },
+    {
+      name: 'North Branch',
+      address: 'Plainview Drive, Barangay Wilfredo Aquino (near Robinsons Cybergate), Davao City',
+      hours: '7:00 AM – 8:00 PM',
+    },
+  ],
+  
   },
   {
-    id: 'milk-and-honey',
-    name: 'Milk & Honey',
+    id: 'the-bloom-coffee',
+    name: 'The Bloom Coffee',
+    category: 'coffee',
+    budget: '200-500',
+    hours: '7:00 AM – 9:00 PM',
+    description: 'A coffee shop and startup space in Ecoland that combines coffee with a workspace-friendly environment and 24-hour access.',
+    image: bloomCoffee,
+
+  branches: [
+    {
+      name: 'The bloom coffee & Start-Up Space Ecoland Branch',
+      address: 'Corner Walnut Street and Ecoland Drive, Ecoland Phase 7, Davao City (directly across from Verdon Parc Condo and the Indonesian Consulate)',
+      hours: '24 Hours',
+    },
+    {
+      name: 'The bloom Specialty Ecoland Branch',
+      address: 'Ground Floor, RL Building, Ecoland Drive, Davao City',
+      hours: '6:00 AM – 12:00 AM',
+    },
+  ],
+
+  },
+  {
+    id: '495-kitchen',
+    name: '495 Kitchen',
     category: 'food',
     budget: '200-500',
     hours: '11:00 AM – 9:00 PM',
-    description: 'Deconstructed Filipino desserts plated like fine art. The leche flan crème brûlée and halo-halo tart are worth every calorie.',
-    vibes: ['aesthetic', 'date'],
-    image: 'https://images.unsplash.com/photo-1633435901549-110fcd301c7e?w=600&h=400&fit=crop&auto=format',
+    description: 'A restaurant in General Luna known for a creative menu and a casual dining atmosphere suited for meals with friends or dates.',
+    image: kitchen495,
+
+     branches: [
+    {
+      name: 'Mt. Apo / General Luna Branch',
+      address: '495 General Luna Extension, Brgy. Malvar 7-A (near Davao Doctors College and AMA University, just off Mt. Apo St.), Davao City',
+      hours: 'Monday to Saturday, 11:30 AM – 10:00 PM (Kitchen) / Cafe operations typically from 3:00 PM – 10:00 PM',
+    },
+    {
+      name: 'Roxas Branch',
+      address: 'The Roxas Food Trucks by Alsons Dev along Roxas Avenue., Davao City',
+      hours: '4:00 PM – 12:00 AM',
+    },
+    {
+      name: 'Matina Branch',
+      address: 'Calachuchi corner Acacia St., Juna Subdivision (right beside Ateneo de Davao University Matina Campus), Davao City',
+      hours: '11:30 AM – 10:00 PM',
+    },
+  ],
   },
   {
-    id: 'forest-cafe',
-    name: 'Forest Café',
+    id: 'the-good-one',
+    name: 'The Good One',
     category: 'matcha',
     budget: '200-500',
     hours: '8:00 AM – 8:00 PM',
-    description: 'A hushed café tucked under mango trees in Buhangin. Dark interiors, great focus music, and a matcha soft serve that sells out by 2pm.',
-    vibes: ['study', 'aircon', 'wifi'],
-    image: 'https://images.unsplash.com/photo-1536256263959-770b48d82b0a?w=600&h=400&fit=crop&auto=format',
+    description: 'A café in Doña Vicenta serving coffee and café treats in a relaxed neighborhood setting.',
+    image: goodOne,
+
+      branches: [
+    {
+      name: 'Torres Branch',
+      address: 'Sputnik St., Doña Vicenta Village, Torres area, Davao City',
+      hours: '12:00 PM – 11:00 PM',
+    },
+    {
+      name: 'SM Ecoland Branch',
+      address: '2nd Level, SM City Davao Mall Expansion (New building), Davao City',
+      hours: '10:00 AM – 9:00 PM',
+    },
+  ],
+  
   },
+  
   {
-    id: 'the-local-brew',
-    name: 'The Local Brew',
+    id: 'laus-cafe',
+    name: 'Laus Cafe',
     category: 'coffee',
-    budget: 'under200',
+    budget: '200-500',
     hours: '6:00 AM – 6:00 PM',
-    description: 'Proudly serving single-origin Mt. Apo beans since 2019. Casual, community-run, and never too loud. Regulars know it by name.',
-    vibes: ['wifi', 'study', 'outlets'],
-    image: 'https://images.unsplash.com/photo-1564849744694-348ecd00c279?w=600&h=400&fit=crop&auto=format',
+    description: 'A café and event-friendly spot in Doña Vicenta offering a relaxed setting for coffee, casual meals, and gatherings.',
+    image: lausCafe,
+  
+      branches: [
+    {
+      name: 'Doña Vicenta Branch',
+      address: 'Ponce Suites, Doña Vicenta, Poblacion District, Davao City',
+      hours: '9:00 AM – 9:00 PM',
+    },
+    {
+      name: 'Sta. Lucia Branch',
+      address: 'Ground Level, Sta. Lucia Mall Buhangin, Davao City',
+      hours: '10:00 AM – 9:00 PM',
+    },
+  ],
+  
   },
   {
-    id: 'hanamachi',
-    name: 'Hanamachi',
+    id: 'christianitea',
+    name: 'Christianitea',
     category: 'food',
-    budget: '500plus',
+    budget: 'under200',
     hours: '12:00 PM – 10:00 PM',
-    description: 'Japanese-Filipino fusion small plates in a moody, candlelit space. The ube gyoza has a waitlist and still sells out before 8pm.',
-    vibes: ['aesthetic', 'date', 'aircon'],
-    image: 'https://images.unsplash.com/photo-1780444051701-2e62c241446f?w=600&h=400&fit=crop&auto=format',
+    description: 'A Davao tea and drinks spot known for milk tea and other refreshments, with a casual late-night atmosphere.',
+    image: christianitea,
   },
   {
-    id: 'cafe-wanderer',
-    name: 'Café Wanderer',
+    id: 'prelaya-cafe',
+    name: 'Café Prelaya',
     category: 'coffee',
     budget: '200-500',
     hours: '2:00 PM – 11:00 PM',
-    description: 'A rooftop café overlooking Davao Bay that opens at 2pm and glows after dark. Best visited around 5pm when the sky turns tangerine.',
-    vibes: ['sunset', 'aesthetic', 'date'],
-    image: 'https://images.unsplash.com/photo-1469631423273-6995642a6a40?w=600&h=400&fit=crop&auto=format',
+    description: 'A cozy coffee and cheesecake spot in Doña Vicenta, known for cheesecake, matcha, coffee, and a relaxing garden-like atmosphere.',
+    image: prelayaCafe,
   },
   {
-    id: 'yuki-tea',
-    name: 'Yuki Tea',
+    id: 'steep-kohi',
+    name: 'Steep Kohi',
     category: 'matcha',
-    budget: 'under200',
+    budget: '200-500',
     hours: '10:00 AM – 8:00 PM',
-    description: 'Minimalist white interiors and delicate matcha shortbread biscuits. The most Instagrammable matcha cup in the city under ₱150.',
-    vibes: ['aesthetic', 'aircon'],
-    image: 'https://images.unsplash.com/photo-1727850005779-1e24cac382d4?w=600&h=400&fit=crop&auto=format',
+    description: 'A small specialty café in Poblacion known for matcha drinks, desserts, and attentive service in a warm, cozy setting.',
+    image: steepKohi,
   },
   {
-    id: 'bites-and-blooms',
-    name: 'Bites & Blooms',
+    id: 'kanto-torres',
+    name: 'Kanto Torres',
     category: 'food',
     budget: 'under200',
     hours: '7:00 AM – 3:00 PM',
-    description: 'A plant-lined takeout window serving avocado toast, acai bowls, and cold-pressed juice. The morning crowd knows to arrive early.',
-    vibes: ['aesthetic', 'wifi'],
-    image: 'https://images.unsplash.com/photo-1633435902472-a12786c5b311?w=600&h=400&fit=crop&auto=format',
+    description: 'A casual food spot along F. Torres Street, suited for affordable meals and late-day dining.',
+    image: kantoTorres,
   },
-];
+  {
+    id: 'crazy-bite',
+    name: 'Crazy Bite',
+    category: 'food',
+    budget: '200-500',
+    hours: '11:00 AM – 10:00 PM',
+    description: 'A café and diner with a lively rooftop setting, offering food and drinks in a casual social atmosphere.',
+    image: crazyBite,
+  },
+  {
+    id: 'tola',
+    name: 'Tola',
+    category: 'food',
+    budget: '500plus',
+    hours: '10:00 AM - 10:00 PM',
+    description: 'A Filipino restaurant in the Oboza Compound serving Filipino food in a heritage-style setting that works well for relaxed meals and gatherings.',
+    image: tola,
+  },
+  {
+    id: 'keepsakes',
+    name: 'Keepsakes',
+    category: 'food',
+    budget: '500plus',
+    hours: '10:00 AM - 8:00 PM',
+    description: 'A Davao restaurant and café with several locations, offering a comfortable setting for meals, coffee, and casual gatherings.',
+    image: keepsakes,
+
+     branches: [
+    {
+      name: 'Mayon Branch',
+      address: ' Mt. Mayon Street (near Rotunda / DDC), Davao City',
+      hours: '12:00 PM – 11:00 PM',
+    },
+    {
+      name: 'Jacinto Branch',
+      address: 'acinto Street (Ateneo Blue building), Davao City',
+      hours: '10:00 AM – 9:00 PM',
+    },
+    {
+      name: 'Matina Branch',
+      address: 'Matina Town Square, MacArthur Highway, Davao City',
+      hours: '10:00 AM – 9:00 PM',
+    },
+    {
+      name: 'Ma-a Branch',
+      address: 'Ma-a Road (ESL Building, in front of Stockbridge International School), Davao City',
+      hours: '10:00 AM – 9:00 PM',
+    },
+  ],
+
+  },
+  {
+    id: 'rooftop-cafe-bar',
+    name: 'Rooftop Cafe Bar',
+    category: 'food',
+    budget: '200-500',
+    hours: '9:00 AM - 11:00 PM',
+    description: 'A rooftop restaurant and café in Matina with elevated city views and a late-night atmosphere for food, drinks, and social gatherings.',
+    image: rooftop,
+  },
+  {
+    id: 'pixel-diner-cafe',
+    name: 'Pixel Diner Cafe',
+    category: 'food',
+    budget: '200-500',
+    hours: '10:00 AM - 10:00 PM',
+    description: 'A retro-style diner and café along V. Mapa serving casual food and drinks in a nostalgic setting.',
+    image: pixelDinner,
+  },
+  {
+    id: 'bmac',
+    name: 'B-MAC Pares Usok',
+    category: 'food',
+    budget: 'under200',
+    hours: '8:00 AM - 10:00 PM',
+    description: 'An affordable Davao restaurant known for pares and late-night dining, suited for quick and casual meals.',
+    image: bmac,
+  },
+  {
+    id: 'taco-dash',
+    name: 'Taco Dash',
+    category: 'food',
+    budget: 'under200',
+    hours: '11:00 AM - 10:00 PM',
+    description: 'A casual taco restaurant on Lopez Jaena Street offering affordable Mexican-inspired food and drinks.',
+    image: tacoDash,
+
+    
+      branches: [
+    {
+      name: 'Lopez Jaena Branch',
+      address: 'Lopez Jaena St., corner V. Mapa St., Poblacion District, Davao City',
+      hours: 'Monday to Saturday: 1:00 PM – 12:00 AM',
+    },
+    {
+      name: 'GSIS Branch',
+      address: 'Jupiter St., corner Milkyway St., GSIS Subdivision, Matina, Davao City',
+      hours: 'Monday to Sunday: 1:00 PM – 12:00 AM',
+    },
+  ],
+  
+  },
+  {
+    id: 'jgaa-food-and-drinks',
+    name: 'JGAA Food and Drinks',
+    category: 'food',
+    budget: '500plus',
+    hours: '10:00 AM - 9:00 PM',
+    description: 'A Thai restaurant in Poblacion offering a more dinner-focused setting with late-night hours and a social atmosphere.',
+    image: jgaa,
+  },
+  {
+    id: 'delicakes',
+    name: 'Delicakes',
+    category: 'coffee',
+    budget: 'under200',
+    hours: '9:00 AM - 8:00 PM',
+    description: 'A small coffee shop in Marfori Heights focused on cakes, coffee, and casual sweet treats.',
+    image: delicakes,
+},
+{
+    id: 'huckleberry',
+    name: 'Huckleberry',
+    category: 'food', 
+    budget: '200-500',
+    hours: '10:00 AM - 9:00 PM',
+    description: 'A charming café known for its artisanal pastries and specialty coffees. The warm ambiance makes it a favorite spot for both locals and tourists.',
+    image: huckleberry,
+},
+
+
+]

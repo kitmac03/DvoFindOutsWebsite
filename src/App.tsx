@@ -1,6 +1,6 @@
 import { useState, useEffect, useMemo } from 'react';
-import type { Category, Budget, VibeTag, Page, Place } from './types';
-import { CATEGORY_META, BUDGET_META, VIBE_META } from './types';
+import type { Category, Budget, Page, Place } from './types';
+import { CATEGORY_META, BUDGET_META } from './types';
 import { PLACES } from './data';
 import PlaceCard from './components/PlaceCard';
 
@@ -171,16 +171,7 @@ function EditorsPick({
             <p className="text-ink-light dark:text-d-muted leading-relaxed mb-4">
               {place.description}
             </p>
-            <div className="flex flex-wrap gap-2 mb-6">
-              {place.vibes.map((v) => {
-                const meta = VIBE_META[v];
-                return (
-                  <span key={v} className="text-sm px-3 py-1 rounded-full bg-sage-muted dark:bg-d-surface text-sage-hover dark:text-sage-light font-medium">
-                    {meta.icon} {meta.label}
-                  </span>
-                );
-              })}
-            </div>
+           
           </div>
           <div className="flex gap-3">
             <button
@@ -268,13 +259,7 @@ function RandomModal({
           </div>
           <h3 className="font-display font-bold text-2xl text-ink dark:text-d-text mb-2">{place.name}</h3>
           <p className="text-sm text-ink-light dark:text-d-muted leading-relaxed mb-4 line-clamp-2">{place.description}</p>
-          <div className="flex flex-wrap gap-1.5 mb-5">
-            {place.vibes.map((v) => (
-              <span key={v} className="text-xs px-2 py-0.5 rounded-full bg-sage-muted dark:bg-d-surface text-sage-hover dark:text-sage-light font-medium">
-                {VIBE_META[v].icon} {VIBE_META[v].label}
-              </span>
-            ))}
-          </div>
+          
           <div className="flex gap-2">
             <button
               onClick={() => onToggleFavorite(place.id)}
