@@ -26,6 +26,9 @@ import delicakes from './assets/delicakes.jfif';
 import huckleberry from './assets/huckleberry.jfif';
 import fourthStreetCafe from './assets/fourthStreetCafe.png';
 import Ureshi from './assets/Ureshi.png';
+import BlankSpace from './assets/BlankSpace.jfif';
+import ALittleLately from './assets/ALittleLately.png';
+import Koncrete from './assets/Koncrete.png';
 
 export const PLACES: Place[] = [
   {
@@ -450,5 +453,32 @@ export const PLACES: Place[] = [
     hours: 'Sunday–Thursday: 11 AM – 11 PM | Friday–Saturday: 11 AM – 12 AM',
     description: 'A a specialty matcha cafe and whisking bar in Davao City that pairs powdered green tea (matcha) with ureshi',
     image: Ureshi,
+},
+{
+    id: 'blank-space',
+    name: 'Blank Space',
+    category: 'matcha', 
+    budget: '300',
+    hours: '9:00 AM - 11:30 PM',
+    description: 'Known for specialty espresso, pour-over and filter coffees, matcha drinks, and a casual, minimalist hangout space',
+    image: BlankSpace,
+},
+{
+    id: 'a-little-lately',
+    name: 'A Little Lately',
+    category: 'matcha', 
+    budget: '300',
+    hours: '9:00 AM - 10:00 PM',
+    description: 'A small, hidden coffee shop known for its espresso drinks, ceremonial-grade matcha, and hojicha.',
+    image: ALittleLately,
+},
+{
+    id: 'Koncrete',
+    name: 'Koncrete',
+    category: 'coffee', 
+    budget: '150-200',
+    hours: '2:00 PM - 12:00 MN',
+    description: 'A coffee shop built around a raw, minimalist, industrial concrete aesthetic or specifically to Koncrete',
+    image: Koncrete,
 },
 ]
