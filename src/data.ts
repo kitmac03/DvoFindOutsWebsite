@@ -31,6 +31,7 @@ import ALittleLately from './assets/ALittleLately.png';
 import Koncrete from './assets/Koncrete.png';
 import KntoCinco from './assets/KntoCinco.png';
 import MandatoryMatcha from './assets/MandatoryMatcha.png';
+import CafeRacer from './assets/CafeRacer.png';
 
 export const PLACES: Place[] = [
   {
@@ -514,4 +515,27 @@ export const PLACES: Place[] = [
     description: 'A cozy cafe in downtown Davao City that specializes in matcha-based drinks offering a serene atmosphere for tea enthusiasts (with wifi & outlets).',
     image: MandatoryMatcha,
 },
+{
+    id: 'cafe-racer',
+    name: 'Café Racer',
+    category: 'coffee', 
+    budget: '300',
+    hours: 'Wednesday to Monday: 2PM to 9PM | Tuesday: Closed',
+    description: 'A cozy cafe in downtown Davao City that specializes in matcha-based drinks offering a serene atmosphere for tea enthusiasts (with wifi & outlets).',
+    image: CafeRacer,
+
+    branches: [
+    {
+      name: 'Sandawa Branch',
+      address: 'D6 2F, Berld Bldg, Guillermo E. Torres St, Talomo, Davao City',
+      hours: '12 PM-12 AM',
+    },
+    {
+      name: 'Lanang Branch',
+      address: 'Lanang, Davao City',
+      hours: '10 AM-2 AM',
+    },
+  ],
+},
+
 ]
