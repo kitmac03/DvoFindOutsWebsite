@@ -24,6 +24,8 @@ import tacoDash from './assets/taco-dash.jfif';
 import jgaa from './assets/jgaa.jfif';
 import delicakes from './assets/delicakes.jfif';
 import huckleberry from './assets/huckleberry.jfif';
+import fourthStreetCafe from './assets/fourthStreetCafe.png';
+import Ureshi from './assets/Ureshi.png';
 
 export const PLACES: Place[] = [
   {
@@ -92,7 +94,13 @@ export const PLACES: Place[] = [
       address: 'Three Yards, Casiana V.A. St., Juna Subdivision, Matina, Davao City',
       hours: '12:00 PM – 7:00 PM',
     },
+    {
+      name: 'Paragon Mall Branch',
+      address: 'Retail 17, Ground floor, The Paragon Lifestyle Mall, Gen. Douglas MacArthur Hwy, Matina, Davao City, Davao City',
+      hours: '8:00 AM – 10:00 PM',
+    },
   ],
+
   },
   {
     id: 'headspace-cafe',
@@ -411,6 +419,36 @@ export const PLACES: Place[] = [
     description: 'A charming café known for its artisanal pastries and specialty coffees. The warm ambiance makes it a favorite spot for both locals and tourists.',
     image: huckleberry,
 },
+ 
+{
+    id: 'fourth-street-cafe',
+    name: 'Fourth Street Café',
+    category: 'coffee', 
+    budget: '150-200',
+    hours: '7:00 AM - 10:00 PM',
+    description: 'Savor the Heart of Davao City. Elevate your day with premium handcrafted brews, exquisite flavors, and an unforgettable ambiance at Fourth Street Cafe.',
+    image: fourthStreetCafe,
 
-
+    branches: [
+    {
+      name: 'Poblacion District Branch',
+      address: 'Fourth Street Cafe, Barangay Narra St, Poblacion District, Davao City, 8000 Davao del Sur',
+      hours: 'Monday to Saturday: 7:00 AM – 10:00 PM',
+    },
+    {
+      name: 'Malvar Street Branch',
+      address: 'General Malvar Street, across from St. Jude Parish,Davao City',
+      hours: 'Monday to Saturday: 6:00 AM – 5:00 AM',
+    },
+  ],
+},
+{
+    id: 'ureshi',
+    name: 'Matcha Ureshi',
+    category: 'matcha', 
+    budget: '300',
+    hours: 'Sunday–Thursday: 11 AM – 11 PM | Friday–Saturday: 11 AM – 12 AM',
+    description: 'A a specialty matcha cafe and whisking bar in Davao City that pairs powdered green tea (matcha) with ureshi',
+    image: Ureshi,
+},
 ]

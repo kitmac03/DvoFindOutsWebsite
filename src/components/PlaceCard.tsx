@@ -94,15 +94,15 @@ export default function PlaceCard({
         <div className="p-4 flex flex-col gap-2 flex-1">
 
           {/* Name + Budget */}
-          <div className="flex items-start justify-between gap-2">
-            <h3 className="font-display font-semibold text-lg leading-snug text-ink dark:text-d-text">
-              {place.name}
-            </h3>
+<div className="flex items-start justify-between gap-2">
+  <h3 className="font-display font-semibold text-lg leading-snug text-ink dark:text-d-text">
+    {place.name}
+  </h3>
 
-            <span className="text-sm font-bold text-sage dark:text-sage-light shrink-0 mt-0.5">
-              {budget.symbol}
-            </span>
-          </div>
+  <span className="text-sm font-bold text-sage dark:text-sage-light shrink-0 mt-0.5">
+    {BUDGET_META[place.budget].label}
+  </span>
+</div>
 
           {/* Category + Hours */}
           <div className="flex items-center gap-2 text-sm text-muted dark:text-d-muted">
@@ -189,7 +189,7 @@ export default function PlaceCard({
                 </div>
 
                 <span className="text-sm font-bold text-sage dark:text-sage-light">
-                  {budget.symbol}
+                  {budget.label}
                 </span>
               </div>
 

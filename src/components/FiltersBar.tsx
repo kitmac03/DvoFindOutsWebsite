@@ -1,5 +1,4 @@
-import type { Category, Budget, VibeTag } from '../types';
-import { VIBE_META } from '../types';
+import type { Category, Budget } from '../types';
 
 interface FiltersBarProps {
   search: string;
@@ -8,8 +7,6 @@ interface FiltersBarProps {
   onCategory: (v: Category | 'all') => void;
   activeBudget: Budget | 'all';
   onBudget: (v: Budget | 'all') => void;
-  activeVibes: VibeTag[];
-  onVibeToggle: (v: VibeTag) => void;
   onRandom: () => void;
   resultCount: number;
 }
@@ -24,17 +21,17 @@ const categories: { value: Category | 'all'; label: string; icon: string }[] = [
 const budgets: { value: Budget | 'all'; label: string }[] = [
   { value: 'all', label: 'Any budget' },
   { value: 'under200', label: 'Under ₱200' },
+  { value: '150-200', label: '₱150 – ₱200' },
   { value: '200-500', label: '₱200 – ₱500' },
+  { value: '300', label: '₱300' },
   { value: '500plus', label: '₱500+' },
+  { value: 'over500', label: 'Over ₱500' },
 ];
-
-const allVibes = Object.entries(VIBE_META) as [VibeTag, (typeof VIBE_META)[VibeTag]][];
 
 export default function FiltersBar({
   search, onSearch,
   activeCategory, onCategory,
   activeBudget, onBudget,
-  activeVibes, onVibeToggle,
   onRandom,
   resultCount,
 }: FiltersBarProps) {
@@ -94,25 +91,7 @@ export default function FiltersBar({
         ))}
       </div>
 
-      <div className="flex gap-2 flex-wrap items-center">
-        <span className="text-xs text-muted dark:text-d-muted font-semibold uppercase tracking-wider">Vibe:</span>
-        {allVibes.map(([key, meta]) => {
-          const active = activeVibes.includes(key);
-          return (
-            <button
-              key={key}
-              onClick={() => onVibeToggle(key)}
-              className={`px-3 py-1 rounded-full text-xs font-semibold transition-all duration-200 ${
-                active
-                  ? 'bg-sage text-white shadow-sm'
-                  : 'bg-warm dark:bg-d-surface text-ink-light dark:text-d-muted border border-border dark:border-d-border hover:border-sage hover:text-sage'
-              }`}
-            >
-              {meta.icon} {meta.label}
-            </button>
-          );
-        })}
-      </div>
+  
 
       <p className="text-xs text-muted dark:text-d-muted">
         Showing <span className="font-bold text-ink-light dark:text-d-text">{resultCount}</span> place{resultCount !== 1 ? 's' : ''}

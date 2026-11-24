@@ -3,6 +3,7 @@ import type { Category, Budget, Page, Place } from './types';
 import { CATEGORY_META, BUDGET_META } from './types';
 import { PLACES } from './data';
 import PlaceCard from './components/PlaceCard';
+import FiltersBar from './components/FiltersBar';
 
 // ─── Navbar ───────────────────────────────────────────────────────────────────
 
@@ -161,7 +162,7 @@ function EditorsPick({
             <div className="flex items-center gap-2 text-sm text-muted dark:text-d-muted mb-3">
               <span>{CATEGORY_META[place.category].icon} {CATEGORY_META[place.category].label}</span>
               <span>·</span>
-              <span className="font-bold text-sage">{BUDGET_META[place.budget].symbol}</span>
+              <span className="font-bold text-sage">{BUDGET_META[place.budget].label}</span>
               <span>·</span>
               <span>{place.hours}</span>
             </div>
@@ -255,7 +256,7 @@ function RandomModal({
         </div>
         <div className="p-5">
           <div className="text-sm text-muted dark:text-d-muted mb-1">
-            {CATEGORY_META[place.category].icon} {CATEGORY_META[place.category].label} · {BUDGET_META[place.budget].symbol} · {place.hours}
+            {CATEGORY_META[place.category].icon} {CATEGORY_META[place.category].label} · {BUDGET_META[place.budget].label} · {place.hours}
           </div>
           <h3 className="font-display font-bold text-2xl text-ink dark:text-d-text mb-2">{place.name}</h3>
           <p className="text-sm text-ink-light dark:text-d-muted leading-relaxed mb-4 line-clamp-2">{place.description}</p>

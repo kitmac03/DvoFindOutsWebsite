@@ -1,6 +1,6 @@
 export type Category = 'matcha' | 'coffee' | 'food';
 
-export type Budget = 'under200' | '200-500' | '500plus';
+export type Budget = 'under200' | '200-500' | '500plus' | '150-200' | 'over500' | '300';
 
 
 export type Page = 'home' | 'matcha' | 'coffee' | 'food' | 'favorites';
@@ -53,8 +53,21 @@ export const BUDGET_META: Record<
     label: '₱200 – ₱500',
     symbol: '₱₱',
   },
+  '300': {
+    label: '₱300',
+    symbol: '₱',
+  },
   '500plus': {
     label: '₱500+',
     symbol: '₱₱₱',
   },
+  '150-200': {
+    label: '₱150 – ₱200',
+    symbol: '₱',
+  },
+  over500: {
+    label: 'Over ₱500',
+    symbol: '₱₱₱',
+  },
+  
 };
