@@ -521,7 +521,7 @@ export const PLACES: Place[] = [
     category: 'coffee', 
     budget: '300',
     hours: 'Wednesday to Monday: 2PM to 9PM | Tuesday: Closed',
-    description: 'A cozy cafe in downtown Davao City that specializes in matcha-based drinks offering a serene atmosphere for tea enthusiasts (with wifi & outlets).',
+    description: 'Pairs specialty coffee and ceremonial matcha with smoked rice dishes and late-night hours, creating a unique and inviting experience for coffee and matcha enthusiasts.',
     image: CafeRacer,
 
     branches: [
