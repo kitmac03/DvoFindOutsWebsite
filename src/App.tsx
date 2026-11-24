@@ -4,6 +4,7 @@ import { CATEGORY_META, BUDGET_META } from './types';
 import { PLACES } from './data';
 import PlaceCard from './components/PlaceCard';
 import FiltersBar from './components/FiltersBar';
+import CreditsModal from './components/CreditsModal';
 
 // ─── Navbar ───────────────────────────────────────────────────────────────────
 
@@ -404,6 +405,7 @@ const filteredPlaces = useMemo(() => {
       id="scroll-root"
       className={`${dark ? 'dark' : ''} min-h-screen overflow-y-auto bg-cream dark:bg-d-bg text-ink dark:text-d-text font-sans`}
     >
+      <CreditsModal />
       <Navbar
         page={page}
         onPage={navigateTo}
