@@ -29,6 +29,8 @@ import Ureshi from './assets/Ureshi.png';
 import BlankSpace from './assets/BlankSpace.jfif';
 import ALittleLately from './assets/ALittleLately.png';
 import Koncrete from './assets/Koncrete.png';
+import KntoCinco from './assets/KntoCinco.png';
+import MandatoryMatcha from './assets/MandatoryMatcha.png';
 
 export const PLACES: Place[] = [
   {
@@ -480,5 +482,36 @@ export const PLACES: Place[] = [
     hours: '2:00 PM - 12:00 MN',
     description: 'A coffee shop built around a raw, minimalist, industrial concrete aesthetic or specifically to Koncrete',
     image: Koncrete,
+},
+{
+    id: 'knto-cinco',
+    name: 'Knto Cinco',
+    category: 'coffee', 
+    budget: '300',
+    hours: 'Lapu-Lapu: 8:00 AM - 10:00 PM | Puan: 10:00 AM - 5:00 AM',
+    description: 'A specialty coffee shop serving 100% Mt. Apo Arabica, ceremonial matcha, and pasta.',
+    image: KntoCinco,
+
+    branches: [
+    {
+      name: 'Lapu-Lapu Branch',
+      address: 'Crossroads Bldg. corner Porras & Lapu-lapu street, Davao City',
+      hours: 'Mon-Tue 10am-12am | Wed-Sun 8am-12am',
+    },
+    {
+      name: 'Puan Branch',
+      address: 'Carmelo Homes, Puan, Davao City',
+      hours: 'Mon-Tue 12nn-12am | Wed-Sun 10am-12mn',
+    },
+  ],
+},
+{
+    id: 'mandatory-matcha',
+    name: 'Mandatory Matcha',
+    category: 'matcha', 
+    budget: '300',
+    hours: 'Wednesday to Monday: 2PM to 9PM | Tuesday: Closed',
+    description: 'A cozy cafe in downtown Davao City that specializes in matcha-based drinks offering a serene atmosphere for tea enthusiasts (with wifi & outlets).',
+    image: MandatoryMatcha,
 },
 ]
