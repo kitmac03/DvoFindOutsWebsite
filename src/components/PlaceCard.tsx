@@ -9,6 +9,7 @@ interface PlaceCardProps {
 }
 
 const vibeColorClass = (color: string) => {
+  
   if (color === 'sage') {
     return 'bg-sage-muted text-sage-hover dark:bg-[#2a3a2b] dark:text-sage-light';
   }
@@ -18,6 +19,11 @@ const vibeColorClass = (color: string) => {
   }
 
   return 'bg-amber-light text-amber dark:bg-[#3a2a18] dark:text-amber';
+  
+};
+
+const getGoogleMapsUrl = (address: string) => {
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`;
 };
 
 export default function PlaceCard({
@@ -215,47 +221,86 @@ export default function PlaceCard({
                 </p>
               </div>
 
-              {/* Branches */}
-              {hasBranches && (
-                <div className="mt-5">
-                  <div className="flex items-center justify-between mb-3">
-                    <h3 className="text-sm font-bold text-ink dark:text-d-text">
-                      📍 Branches
-                    </h3>
+              
+{/* =========================
+    LOCATION / BRANCHES
+========================== */}
 
-                    <span className="text-xs text-muted dark:text-d-muted">
-                      {place.branches!.length}{' '}
-                      {place.branches!.length === 1
-                        ? 'location'
-                        : 'locations'}
-                    </span>
-                  </div>
+{(hasBranches || place.address) && (
+  <div className="mt-5">
 
-                  <div className="space-y-3">
-                    {place.branches!.map((branch) => (
-                      <div
-                        key={`${place.id}-${branch.name}`}
-                        className="rounded-xl border border-border dark:border-d-border bg-sage-muted/40 dark:bg-d-surface p-4"
-                      >
-                        {/* Branch Name */}
-                        <p className="text-sm font-semibold text-ink dark:text-d-text">
-                          {branch.name}
-                        </p>
+    <h3 className="text-sm font-bold text-ink dark:text-d-text mb-3">
+      📍 {hasBranches ? 'Branches' : 'Location'}
+    </h3>
 
-                        {/* Address */}
-                        <p className="text-xs text-muted dark:text-d-muted mt-2 leading-relaxed">
-                          📍 {branch.address}
-                        </p>
+    {/* Multiple Branches */}
+    {hasBranches && (
+      <div className="space-y-3">
+        {place.branches!.map((branch) => (
+          <div
+            key={`${place.id}-${branch.name}`}
+            className="rounded-xl border border-border dark:border-d-border bg-sage-muted/40 dark:bg-d-surface p-4"
+          >
+            <p className="text-sm font-semibold text-ink dark:text-d-text">
+              {branch.name}
+            </p>
 
-                        {/* Branch Hours */}
-                        <p className="text-xs text-muted dark:text-d-muted mt-2">
-                          🕐 {branch.hours}
-                        </p>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              )}
+            {/* Clickable Branch Address */}
+            <a
+              href={getGoogleMapsUrl(branch.address)}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={(e) => e.stopPropagation()}
+              className="text-xs text-muted dark:text-d-muted mt-2 leading-relaxed hover:text-sage dark:hover:text-sage-light transition-colors cursor-pointer block"
+            >
+              📍 {branch.address}
+
+              <span className="ml-1 text-sage dark:text-sage-light font-semibold">
+                ↗ Open in Google Maps
+              </span>
+            </a>
+
+            <p className="text-xs text-muted dark:text-d-muted mt-2">
+              🕐 {branch.hours}
+            </p>
+          </div>
+        ))}
+      </div>
+    )}
+
+    {/* Single Location */}
+    {!hasBranches && place.address && (
+      <div className="rounded-xl border border-border dark:border-d-border bg-sage-muted/40 dark:bg-d-surface p-4">
+
+        <p className="text-sm font-semibold text-ink dark:text-d-text">
+          Main Location
+        </p>
+
+        {/* Clickable Single Address */}
+        <a
+          href={getGoogleMapsUrl(place.address)}
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={(e) => e.stopPropagation()}
+          className="text-xs text-muted dark:text-d-muted mt-2 leading-relaxed hover:text-sage dark:hover:text-sage-light transition-colors cursor-pointer block"
+        >
+          📍 {place.address}
+
+          <span className="ml-1 text-sage dark:text-sage-light font-semibold">
+            ↗ Open in Google Maps
+          </span>
+        </a>
+
+        <p className="text-xs text-muted dark:text-d-muted mt-2">
+          🕐 {place.hours}
+        </p>
+
+      </div>
+    )}
+
+  </div>
+)}
+
 
               {/* Close Button */}
               <button

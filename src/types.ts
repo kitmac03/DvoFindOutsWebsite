@@ -25,6 +25,7 @@ export interface Place {
   hours: string;
   description: string;
   image: string;
+  address?: string;
   editorsPick?: boolean;
   branches?: Branch[];
 }
