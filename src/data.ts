@@ -32,6 +32,7 @@ import Koncrete from './assets/Koncrete.png';
 import KntoCinco from './assets/KntoCinco.png';
 import MandatoryMatcha from './assets/MandatoryMatcha.png';
 import CafeRacer from './assets/CafeRacer.png';
+import Hortus from './assets/Hortus.png';
 
 export const PLACES: Place[] = [
   {
@@ -483,6 +484,15 @@ export const PLACES: Place[] = [
     hours: '2:00 PM - 12:00 MN',
     description: 'A coffee shop built around a raw, minimalist, industrial concrete aesthetic or specifically to Koncrete',
     image: Koncrete,
+},
+{
+    id: 'hortus-cafe',
+    name: 'Hortus Café',
+    category: 'coffee', 
+    budget: '300plus',
+    hours: 'Tues-Thurs 2PM-10PM | Fri-Sun 2PM-11PM',
+    description: 'New Greek Inspired Cafe in Davao City. They serve really good food along with their coffee and matcha',
+    image: Hortus,
 },
 {
     id: 'knto-cinco',

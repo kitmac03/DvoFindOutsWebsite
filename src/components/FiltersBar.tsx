@@ -24,8 +24,8 @@ const budgets: { value: Budget | 'all'; label: string }[] = [
   { value: '150-200', label: '₱150 – ₱200' },
   { value: '200-500', label: '₱200 – ₱500' },
   { value: '300', label: '₱300' },
+  { value: '300plus', label: '₱300+' },
   { value: '500plus', label: '₱500+' },
-  { value: 'over500', label: 'Over ₱500' },
 ];
 
 export default function FiltersBar({
