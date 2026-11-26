@@ -22,8 +22,22 @@ const vibeColorClass = (color: string) => {
   
 };
 
-const getGoogleMapsUrl = (address: string) => {
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`;
+
+const getGoogleMapsUrl = (
+  shopName: string,
+  address?: string,
+  branchName?: string
+) => {
+  const searchQuery = [
+    shopName,
+    branchName,
+    address,
+    'Davao City'
+  ]
+    .filter(Boolean)
+    .join(', ');
+
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(searchQuery)}`;
 };
 
 export default function PlaceCard({
@@ -247,7 +261,7 @@ export default function PlaceCard({
 
             {/* Clickable Branch Address */}
             <a
-              href={getGoogleMapsUrl(branch.address)}
+              href={getGoogleMapsUrl(place.name, branch.address, branch.name)}
               target="_blank"
               rel="noopener noreferrer"
               onClick={(e) => e.stopPropagation()}
@@ -278,7 +292,7 @@ export default function PlaceCard({
 
         {/* Clickable Single Address */}
         <a
-          href={getGoogleMapsUrl(place.address)}
+          href={getGoogleMapsUrl(place.name, place.address)}
           target="_blank"
           rel="noopener noreferrer"
           onClick={(e) => e.stopPropagation()}

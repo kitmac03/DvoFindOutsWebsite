@@ -35,6 +35,8 @@ import CafeRacer from './assets/CafeRacer.png';
 import Hortus from './assets/Hortus.png';
 import Konii from './assets/Konii.png';
 import ThirdSpace from './assets/ThirdSpace.png';
+import ManuCafe from './assets/ManuCafe.png';
+import WuCafe from './assets/WuCafe.png';
 
 
 export const PLACES: Place[] = [
@@ -50,17 +52,17 @@ export const PLACES: Place[] = [
      branches: [
     {
       name: 'Juna Branch',
-      address: 'Juna Avenue, Matina (beside Lispher Inn), Davao City',
+      address: 'Hygge Juna Avenue, Matina (beside Lispher Inn), Davao City',
       hours: '24/7',
     },
     {
       name: 'Juan Luna Branch',
-      address: 'Juan Luna St. corner Juan dela Cruz St., Davao City',
+      address: 'Hygge Juan Luna St. corner Juan dela Cruz St., Davao City',
       hours: '24/7',
     },
     {
       name: 'Jacinto Branch',
-      address: ' Emilio Jacinto St., Poblacion District (beside Kisom Atelier), Davao City',
+      address: 'Hygge Emilio Jacinto St., Poblacion District (beside Kisom Atelier), Davao City',
       hours: '8:00 AM – 1:00 AM',
     },
   ],
@@ -72,7 +74,7 @@ export const PLACES: Place[] = [
     budget: '250-300',
     hours: '11:00 AM – 9:00 PM',
     description: 'A Japanese-inspired coffee and matcha spot in Doña Vicenta, suited for relaxed drinks and casual café visits.',
-    address: 'Door 3, 2nd Floor, JTL Plaza Bldg, Doña Vicenta Dr, Doña Vicenta, Davao City, 8000 Davao del Sur',
+    address: 'Out of boredom, Door 3, 2nd Floor, JTL Plaza Bldg, Doña Vicenta Dr, Doña Vicenta, Davao City, 8000 Davao del Sur',
     image: oobCafe,
     editorsPick: true,
   },
@@ -83,7 +85,7 @@ export const PLACES: Place[] = [
     budget: '300plus',
     hours: '24 Hours',
     description: 'A garden-style restaurant and café with a nature-filled setting, known for Filipino and comfort-food dishes and a relaxed atmosphere.',
-    address: '114, Morales Compound, Talomo, Davao City, 8000 Davao del Sur',
+    address: 'JH Garden, 114, Morales Compound, Talomo, Davao City, 8000 Davao del Sur',
     image: JhGarden,
   },
   {
@@ -126,12 +128,12 @@ export const PLACES: Place[] = [
      branches: [
     {
       name: 'Dela Cruz Branch',
-      address: 'J. Dela Cruz St, Barangay 29-C, Poblacion District, Davao City',
+      address: 'Headspace Café, J. Dela Cruz St, Barangay 29-C, Poblacion District, Davao City',
       hours: '8:00 AM – 12:00 AM',
     },
     {
       name: 'Bajada Branch',
-      address: 'J.P Laurel Ave, Bajada, Davao City',
+      address: 'Headspace Café, J.P Laurel Ave, Bajada, Davao City',
       hours: '8:00 AM – 12:00 AM',
     },
   ],
@@ -144,7 +146,7 @@ export const PLACES: Place[] = [
     budget: '500plus',
     hours: '8:00 AM – 6:00 PM',
     description: 'Sandwiches built with local ingredients and homemade spreads. The tuna melt on sourdough is the best ₱130 you\'ll spend in Davao.',
-    address: 'Maryknoll Dr, Lanang, Davao City, 8000 Davao del Sur',
+    address: 'Garden by the Bay,Maryknoll Dr, Lanang, Davao City, 8000 Davao del Sur',
     image: gardenByTheBay,
   },
   {
@@ -159,12 +161,12 @@ export const PLACES: Place[] = [
      branches: [
     {
       name: 'Marfori Branch',
-      address: 'Paseo Uno, Ruby St., Marfori Heights, Davao City',
+      address: 'Curbside Café, Paseo Uno, Ruby St., Marfori Heights, Davao City',
       hours: '7:00 AM – 8:00 PM',
     },
     {
       name: 'North Branch',
-      address: 'Plainview Drive, Barangay Wilfredo Aquino (near Robinsons Cybergate), Davao City',
+      address: 'Curbside Café, Plainview Drive, Barangay Wilfredo Aquino (near Robinsons Cybergate), Davao City',
       hours: '7:00 AM – 8:00 PM',
     },
   ],
@@ -182,12 +184,12 @@ export const PLACES: Place[] = [
   branches: [
     {
       name: 'The bloom coffee & Start-Up Space Ecoland Branch',
-      address: 'Corner Walnut Street and Ecoland Drive, Ecoland Phase 7, Davao City (directly across from Verdon Parc Condo and the Indonesian Consulate)',
+      address: 'The Bloom Coffee, Corner Walnut Street and Ecoland Drive, Ecoland Phase 7, Davao City (directly across from Verdon Parc Condo and the Indonesian Consulate)',
       hours: '24 Hours',
     },
     {
       name: 'The bloom Specialty Ecoland Branch',
-      address: 'Ground Floor, RL Building, Ecoland Drive, Davao City',
+      address: 'The Bloom Coffee, Ground Floor, RL Building, Ecoland Drive, Davao City',
       hours: '6:00 AM – 12:00 AM',
     },
   ],
@@ -215,7 +217,7 @@ export const PLACES: Place[] = [
     },
     {
       name: 'Matina Branch',
-      address: 'Calachuchi corner Acacia St., Juna Subdivision (right beside Ateneo de Davao University Matina Campus), Davao City',
+      address: '495 Kitchen, Calachuchi corner Acacia St., Juna Subdivision (right beside Ateneo de Davao University Matina Campus), Davao City',
       hours: '11:30 AM – 10:00 PM',
     },
   ],
@@ -232,12 +234,12 @@ export const PLACES: Place[] = [
       branches: [
     {
       name: 'Torres Branch',
-      address: 'Sputnik St., Doña Vicenta Village, Torres area, Davao City',
+      address: 'The Good One, Sputnik St., Doña Vicenta Village, Torres area, Davao City',
       hours: '12:00 PM – 11:00 PM',
     },
     {
       name: 'SM Ecoland Branch',
-      address: '2nd Level, SM City Davao Mall Expansion (New building), Davao City',
+      address: 'The Good One, 2nd Level, SM City Davao Mall Expansion (New building), Davao City',
       hours: '10:00 AM – 9:00 PM',
     },
   ],
@@ -256,12 +258,12 @@ export const PLACES: Place[] = [
       branches: [
     {
       name: 'Doña Vicenta Branch',
-      address: 'Ponce Suites, Doña Vicenta, Poblacion District, Davao City',
+      address: 'Laus Cafe, Ponce Suites, Doña Vicenta, Poblacion District, Davao City',
       hours: '9:00 AM – 9:00 PM',
     },
     {
       name: 'Sta. Lucia Branch',
-      address: 'Ground Level, Sta. Lucia Mall Buhangin, Davao City',
+      address: 'Laus Cafe, Ground Level, Sta. Lucia Mall Buhangin, Davao City',
       hours: '10:00 AM – 9:00 PM',
     },
   ],
@@ -283,6 +285,7 @@ export const PLACES: Place[] = [
     budget: '150-200',
     hours: '2:00 PM – 11:00 PM',
     description: 'A cozy coffee and cheesecake spot in Doña Vicenta, known for cheesecake, matcha, coffee, and a relaxing garden-like atmosphere.',
+    address: 'Café Prelaya, 2nd Floor, Doña Vicenta Dr, Doña Vicenta, Davao City, 8000 Davao del Sur',
     image: prelayaCafe,
   },
   {
@@ -292,6 +295,7 @@ export const PLACES: Place[] = [
     budget: '250-300',
     hours: '10:00 AM – 8:00 PM',
     description: 'A small specialty café in Poblacion known for matcha drinks, desserts, and attentive service in a warm, cozy setting.',
+    address: 'Steep Kohi, 2nd Floor, 3JM7+FXP, Loyola St, Poblacion District, Davao City, Davao del Sur',
     image: steepKohi,
   },
   {
@@ -301,6 +305,7 @@ export const PLACES: Place[] = [
     budget: 'under200',
     hours: '7:00 AM – 3:00 PM',
     description: 'A casual food spot along F. Torres Street, suited for affordable meals and late-day dining.',
+    address: 'Kanto Torres, F. Torres St, Poblacion District, Davao City, 8000 Davao del Sur',
     image: kantoTorres,
   },
   {
@@ -310,7 +315,7 @@ export const PLACES: Place[] = [
     budget: '200-500',
     hours: '11:00 AM – 10:00 PM',
     description: 'A café and diner with a lively rooftop setting, offering food and drinks in a casual social atmosphere.',
-    address: 'Near GH office Depot, Monteverde Building, Roofdeck 6th floor, LHL, corner Sales St, Davao City, 8000 Davao del Sur',
+    address: 'Crazy Bite, Near GH office Depot, Monteverde Building, Roofdeck 6th floor, LHL, corner Sales St, Davao City, 8000 Davao del Sur',
     image: crazyBite,
   },
   {
@@ -320,7 +325,7 @@ export const PLACES: Place[] = [
     budget: '500plus',
     hours: '10:00 AM - 10:00 PM',
     description: 'A Filipino restaurant in the Oboza Compound serving Filipino food in a heritage-style setting that works well for relaxed meals and gatherings.',
-    address: 'Oboza Compound, J.P. Laurel Ave, Poblacion District, Davao City, 8000 Davao del Sur',
+    address: 'Tola, Oboza Compound, J.P. Laurel Ave, Poblacion District, Davao City, 8000 Davao del Sur',
     image: tola,
   },
   {
@@ -335,22 +340,22 @@ export const PLACES: Place[] = [
      branches: [
     {
       name: 'Mayon Branch',
-      address: ' Mt. Mayon Street (near Rotunda / DDC), Davao City',
+      address: 'Keepsakes, Mt. Mayon Street (near Rotunda / DDC), Davao City',
       hours: '12:00 PM – 11:00 PM',
     },
     {
       name: 'Jacinto Branch',
-      address: 'acinto Street (Ateneo Blue building), Davao City',
+      address: 'Keepsakes, Jacinto Street (Ateneo Blue building), Davao City',
       hours: '10:00 AM – 9:00 PM',
     },
     {
       name: 'Matina Branch',
-      address: 'Matina Town Square, MacArthur Highway, Davao City',
+      address: 'Keepsakes, Matina Town Square, MacArthur Highway, Davao City',
       hours: '10:00 AM – 9:00 PM',
     },
     {
       name: 'Ma-a Branch',
-      address: 'Ma-a Road (ESL Building, in front of Stockbridge International School), Davao City',
+      address: 'Keepsakes, Ma-a Road (ESL Building, in front of Stockbridge International School), Davao City',
       hours: '10:00 AM – 9:00 PM',
     },
   ],
@@ -363,7 +368,7 @@ export const PLACES: Place[] = [
     budget: '300plus',
     hours: '9:00 AM - 11:00 PM',
     description: 'A rooftop restaurant and café in Matina with elevated city views and a late-night atmosphere for food, drinks, and social gatherings.',
-    address: '6th Floor, The Peak, J.P. Laurel Ave, Matina, Davao City, 8000 Davao del Sur',
+    address: 'Rooftop Cafe Bar, 6th Floor, The Peak, J.P. Laurel Ave, Matina, Davao City, 8000 Davao del Sur',
     image: rooftop,
   },
   {
@@ -373,7 +378,7 @@ export const PLACES: Place[] = [
     budget: '250-300',
     hours: '10:00 AM - 10:00 PM',
     description: 'A retro-style diner and café along V. Mapa serving casual food and drinks in a nostalgic setting.',
-    address: 'V. Mapa St., Poblacion District, Davao City, 8000 Davao del Sur',
+    address: 'Pixel Diner Cafe, V. Mapa St., Poblacion District, Davao City, 8000 Davao del Sur',
     image: pixelDinner,
   },
   {
@@ -383,7 +388,7 @@ export const PLACES: Place[] = [
     budget: 'under200',
     hours: '8:00 AM - 10:00 PM',
     description: 'An affordable Davao restaurant known for pares and late-night dining, suited for quick and casual meals.',
-    address: '3JF4+86V, Poblacion District, Davao City, Davao del Sur',
+    address: 'B-MAC Pares Usok, 3JF4+86V, Poblacion District, Davao City, Davao del Sur',
     image: bmac,
   },
   {
@@ -393,18 +398,19 @@ export const PLACES: Place[] = [
     budget: 'under200',
     hours: '11:00 AM - 10:00 PM',
     description: 'A casual taco restaurant on Lopez Jaena Street offering affordable Mexican-inspired food and drinks.',
+    address: 'Taco Dash, Lopez Jaena Street, Poblacion District, Davao City, 8000 Davao del Sur',
     image: tacoDash,
 
     
       branches: [
     {
       name: 'Lopez Jaena Branch',
-      address: 'Lopez Jaena St., corner V. Mapa St., Poblacion District, Davao City',
+      address: 'Taco Dash, Lopez Jaena St., corner V. Mapa St., Poblacion District, Davao City',
       hours: 'Monday to Saturday: 1:00 PM – 12:00 AM',
     },
     {
       name: 'GSIS Branch',
-      address: 'Jupiter St., corner Milkyway St., GSIS Subdivision, Matina, Davao City',
+      address: 'Taco Dash, Jupiter St., corner Milkyway St., GSIS Subdivision, Matina, Davao City',
       hours: 'Monday to Sunday: 1:00 PM – 12:00 AM',
     },
   ],
@@ -417,7 +423,7 @@ export const PLACES: Place[] = [
     budget: '500plus',
     hours: '10:00 AM - 9:00 PM',
     description: 'A Thai restaurant in Poblacion offering a more dinner-focused setting with late-night hours and a social atmosphere.',
-    address: '7003 Emilio Jacinto St, Poblacion District, Davao City, 8000 Davao del Sur',
+    address: 'JGAA Food and Drinks, 7003 Emilio Jacinto St, Poblacion District, Davao City, 8000 Davao del Sur',
     image: jgaa,
   },
   {
@@ -427,7 +433,7 @@ export const PLACES: Place[] = [
     budget: 'under200',
     hours: '9:00 AM - 8:00 PM',
     description: 'A small coffee shop in Marfori Heights focused on cakes, coffee, and casual sweet treats.',
-    address: 'Marfori Heights, Davao City, 8000 Davao del Sur',
+    address: 'Delicakes, Marfori Heights, Davao City, 8000 Davao del Sur',
     image: delicakes,
 },
 {
@@ -437,7 +443,7 @@ export const PLACES: Place[] = [
     budget: '200-500',
     hours: '10:00 AM - 9:00 PM',
     description: 'A charming café known for its artisanal pastries and specialty coffees. The warm ambiance makes it a favorite spot for both locals and tourists.',
-    address: 'Oboza Compound, Rizal St, Poblacion District, Davao City, 8000 Davao del Sur',
+    address: 'Huckleberry, Oboza Compound, Rizal St, Poblacion District, Davao City, 8000 Davao del Sur',
     image: huckleberry,
 },
  
@@ -458,7 +464,7 @@ export const PLACES: Place[] = [
     },
     {
       name: 'Malvar Street Branch',
-      address: 'General Malvar Street, across from St. Jude Parish,Davao City',
+      address: 'Fourth Street Cafe, General Malvar Street, across from St. Jude Parish,Davao City',
       hours: 'Monday to Saturday: 6:00 AM – 5:00 AM',
     },
   ],
@@ -470,7 +476,7 @@ export const PLACES: Place[] = [
     budget: '300',
     hours: 'Sunday–Thursday: 11 AM – 11 PM | Friday–Saturday: 11 AM – 12 AM',
     description: 'A a specialty matcha cafe and whisking bar in Davao City that pairs powdered green tea (matcha) with ureshi',
-    address: 'Tavera, Corner V. Mapa St, Davao City, 8000 Davao del Sur',
+    address: 'Matcha Ureshi, Tavera, Corner V. Mapa St, Davao City, 8000 Davao del Sur',
     image: Ureshi,
 },
 {
@@ -480,7 +486,7 @@ export const PLACES: Place[] = [
     budget: '300',
     hours: '9:00 AM - 11:30 PM',
     description: 'Known for specialty espresso, pour-over and filter coffees, matcha drinks, and a casual, minimalist hangout space',
-    address: '3JM7+FXP, Loyola St, Poblacion District, Davao City, Davao del Sur',
+    address: 'Blank Space, 3JM7+FXP, Loyola St, Poblacion District, Davao City, Davao del Sur',
     image: BlankSpace,
 },
 {
@@ -490,7 +496,7 @@ export const PLACES: Place[] = [
     budget: '300',
     hours: '9:00 AM - 10:00 PM',
     description: 'A small, hidden coffee shop known for its espresso drinks, ceremonial-grade matcha, and hojicha.',
-    address: '2F, Door 5, Commercial Bldg, C. M. Recto St, Poblacion District, Davao City, 8000 Davao del Sur',
+    address: 'A Little Lately, 2F, Door 5, Commercial Bldg, C. M. Recto St, Poblacion District, Davao City, 8000 Davao del Sur',
     image: ALittleLately,
 },
 {
@@ -500,7 +506,7 @@ export const PLACES: Place[] = [
     budget: '150-200',
     hours: '2:00 PM - 12:00 MN',
     description: 'A coffee shop built around a raw, minimalist, industrial concrete aesthetic or specifically to Koncrete',
-    address: 'Marfori Emp townhouse, Amethy, Poblacion District, Davao City, 8000 Davao del Sur',
+    address: 'Koncrete, Marfori Emp townhouse, Amethy, Poblacion District, Davao City, 8000 Davao del Sur',
     image: Koncrete,
 },
 {
@@ -510,7 +516,7 @@ export const PLACES: Place[] = [
     budget: '300plus',
     hours: 'Tues-Thurs 2PM-10PM | Fri-Sun 2PM-11PM',
     description: 'New Greek Inspired Cafe in Davao City. They serve really good food along with their coffee and matcha',
-    address: 'Dizon Compound, Matina Aplaya, Davao City 8000',
+    address: 'Hortus Café, Dizon Compound, Matina Aplaya, Davao City 8000',
     image: Hortus,
 },
 {
@@ -520,7 +526,7 @@ export const PLACES: Place[] = [
     budget: '250-300',
     hours: 'Mon, Wed and Thurs 1pm to 9pm | Fri-Sun 2PM-10PM',
     description: 'A specialty coffee shop in Davao City that serves cold brew, matcha, and food in a cozy and minimalist setting.',
-    address: 'Emilio Jacinto Ext, Poblacion District, Davao City, Davao del Sur',
+    address: 'Kanii Slow Bar, Emilio Jacinto Ext, Poblacion District, Davao City, Davao del Sur',
     image: Konii,
 },
 {
@@ -530,7 +536,7 @@ export const PLACES: Place[] = [
     budget: '250',
     hours: '7 AM - 12 MN',
     description: 'the space for every community. slow bar. concept store. studio',
-    address: '3JJ4+JWR Doña Vicenta, Surveyor Street, Bajada, Davao City, 8000 Davao City',
+    address: 'Third Space, 3JJ4+JWR Doña Vicenta, Surveyor Street, Bajada, Davao City, 8000 Davao City',
     image: ThirdSpace,
 },
 {
@@ -545,12 +551,12 @@ export const PLACES: Place[] = [
     branches: [
     {
       name: 'Lapu-Lapu Branch',
-      address: 'Crossroads Bldg. corner Porras & Lapu-lapu street, Davao City',
+      address: 'Knto Cinco, Crossroads Bldg. corner Porras & Lapu-lapu street, Davao City',
       hours: 'Mon-Tue 10am-12am | Wed-Sun 8am-12am',
     },
     {
       name: 'Puan Branch',
-      address: 'Carmelo Homes, Puan, Davao City',
+      address: 'Knto Cinco, Carmelo Homes, Puan, Davao City',
       hours: 'Mon-Tue 12nn-12am | Wed-Sun 10am-12mn',
     },
   ],
@@ -562,8 +568,28 @@ export const PLACES: Place[] = [
     budget: '300',
     hours: 'Wednesday to Monday: 2PM to 9PM | Tuesday: Closed',
     description: 'A cozy cafe in downtown Davao City that specializes in matcha-based drinks offering a serene atmosphere for tea enthusiasts (with wifi & outlets).',
-    address: '2nd floor, 115 P Pelayo St, Poblacion District, Davao City, 8000 Davao del Sur',
+    address: 'Mandatory Matcha, 2nd floor, 115 P Pelayo St, Poblacion District, Davao City, 8000 Davao del Sur',
     image: MandatoryMatcha,
+},
+{
+    id: 'manu-cafe',
+    name: 'Manu Café',
+    category: 'coffee',
+    budget: '300',
+    hours: '7 AM - 10 PM',
+    description: 'a Japandi-inspired cafe in the Poblacion District of Davao City known for coffee, matcha, hojicha, and savory plates.',
+    address: 'Manu Café, Artiaga St, Poblacion District, Davao City, 8000 Davao del Sur',
+    image: ManuCafe,
+},
+{
+    id: 'Wu-cafe',
+    name: 'Wu Café',
+    category: 'coffee',
+    budget: '150-200',
+    hours: '11 AM - 6 PM | Closed on Sundays',
+    description: 'Mid-century-inspired neighborhood coffee shop and cafe.',
+    address: 'Wu Café, Purok 2, Barangay Communal, Buhangin, Davao City, Davao del Sur',
+    image: WuCafe,
 },
 {
     id: 'cafe-racer',
@@ -577,12 +603,12 @@ export const PLACES: Place[] = [
     branches: [
     {
       name: 'Sandawa Branch',
-      address: 'D6 2F, Berld Bldg, Guillermo E. Torres St, Talomo, Davao City',
+      address: 'Café Racer, D6 2F, Berld Bldg, Guillermo E. Torres St, Talomo, Davao City',
       hours: '12 PM-12 AM',
     },
     {
       name: 'Lanang Branch',
-      address: 'Lanang, Davao City',
+      address: 'Café Racer, Lanang, Davao City',
       hours: '10 AM-2 AM',
     },
   ],
