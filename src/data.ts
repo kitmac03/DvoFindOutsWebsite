@@ -37,7 +37,8 @@ import Konii from './assets/Konii.png';
 import ThirdSpace from './assets/ThirdSpace.png';
 import ManuCafe from './assets/ManuCafe.png';
 import WuCafe from './assets/WuCafe.png';
-
+import GingerCafe from './assets/GingerCafe.png';
+import ResetCafe from './assets/ResetCafe.png';
 
 export const PLACES: Place[] = [
   {
@@ -590,6 +591,26 @@ export const PLACES: Place[] = [
     description: 'Mid-century-inspired neighborhood coffee shop and cafe.',
     address: 'Wu Café, Purok 2, Barangay Communal, Buhangin, Davao City, Davao del Sur',
     image: WuCafe,
+},
+{
+    id: 'Ginger-cafe',
+    name: 'Ginger Café',
+    category: 'coffee',
+    budget: '150-200',
+    hours: 'Mon-Fri: 10 AM - 10 PM | Sat-Sun: 1 PM - 11 PM',
+    description: 'Serving coffee, pastries, and drinks in a cozy setting.',
+    address: 'Ginger Café, Unit 4, WYA Building, Watusi St, Buhangin, Davao City, Davao del Sur',
+    image: GingerCafe,
+},
+{
+    id: 'reset-cafe',
+    name: 'Reset Café',
+    category: 'coffee',
+    budget: '300',
+    hours: 'Wed-Sun: 2 PM - 10 PM | Closed on Monday and Tuesday',
+    description: 'positioned as "a place for fresh starts", a coffee shop and café in Davao City that offers a cozy and casual interior suited for solo visits, hangouts, and groups, with Wi-Fi, charging outlets, restroom, takeout, and free street parking.',
+    address: 'Reset Café, Juna Subdivision, Road 3-B, Cesario Street, Ecoland Dr, Talomo, Davao City',
+    image: ResetCafe,
 },
 {
     id: 'cafe-racer',
