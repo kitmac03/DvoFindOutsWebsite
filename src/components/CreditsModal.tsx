@@ -1,25 +1,24 @@
-import { useState } from 'react';
 
 export default function CreditsModal() {
-  const [showCredits, setShowCredits] = useState(true);
-
-  if (!showCredits) return null;
-
   return (
-    <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/40 backdrop-blur-sm">
-      <div className="bg-white w-full max-w-sm rounded-2xl p-6 text-center shadow-xl">
-        <div className="text-4xl mb-3">📸</div>
-        <h2 className="text-xl font-bold mb-3">Photo Credits</h2>
-        <p className="text-sm mb-5">
-          Credits to the respective owners of the photos used on this website.
-          All images belong to their rightful owners.
+    <div className="w-full text-center py-4 px-4 border-t border-border dark:border-d-border">
+      <div className="flex flex-col items-center gap-2">
+
+        <span className="text-xl">📸</span>
+
+        <h3 className="text-sm font-semibold text-ink dark:text-d-text">
+          Photo Credits
+        </h3>
+
+        <p className="text-xs text-ink-light dark:text-d-muted max-w-xl">
+          Credits to the respective owners of the photos used
+          on this website. All images belong to their rightful owners.
         </p>
-        <button
-          onClick={() => setShowCredits(false)}
-          className="w-full py-3 rounded-xl bg-green-600 text-white font-semibold"
-        >
-          Got it!
-        </button>
+
+        <p className="text-[11px] text-muted dark:text-d-muted mt-1">
+          © {new Date().getFullYear()} All Rights Reserved.
+        </p>
+
       </div>
     </div>
   );

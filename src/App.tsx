@@ -405,7 +405,7 @@ const filteredPlaces = useMemo(() => {
       id="scroll-root"
       className={`${dark ? 'dark' : ''} min-h-screen overflow-y-auto bg-cream dark:bg-d-bg text-ink dark:text-d-text font-sans`}
     >
-      <CreditsModal />
+     
       <Navbar
         page={page}
         onPage={navigateTo}
@@ -460,11 +460,17 @@ const filteredPlaces = useMemo(() => {
         />
       </main>
 
-      <footer className="border-t border-border dark:border-d-border py-8 text-center">
-        <p className="font-display italic text-muted dark:text-d-muted text-sm">
-          Made with 🌿 for Davao&apos;s coziest corners
-        </p>
-      </footer>
+      
+<footer className="border-t border-border dark:border-d-border py-8 text-center">
+
+  <p className="font-display italic text-muted dark:text-d-muted text-sm mb-4">
+    Made with 🌿 for Davao's coziest corners
+  </p>
+
+  <CreditsModal />
+
+</footer>
+
 
       {randomPlace && (
         <RandomModal

@@ -1,5 +1,5 @@
 import type { Place } from './types';
-import oobCafe from './assets/oob.jfif';
+import oobCafe from './assets/oob.png';
 import prelayaCafe from './assets/cafe-prelaya.jfif';
 import headspaceCafe from './assets/headspace.jfif';
 import curbside from './assets/curbside.jfif';
@@ -50,6 +50,18 @@ import OLO from './assets/OLO.jfif';
 import AokiMatcha from './assets/AokiMatcha.jfif';
 
 export const PLACES: Place[] = [
+
+  {
+    id: 'oob-cafe',
+    name: 'Out of Boredom',
+    category: 'matcha',
+    budget: '250-300',
+    hours: '11:00 AM – 9:00 PM',
+    description: 'A Japanese-inspired coffee and matcha spot in Doña Vicenta, suited for relaxed drinks and casual café visits.',
+    address: 'Out of boredom, Door 3, 2nd Floor, JTL Plaza Bldg, Doña Vicenta Dr, Doña Vicenta, Davao City, 8000 Davao del Sur',
+    image: oobCafe,
+    editorsPick: true,
+  },
   {
     id: 'hygge-cafe',
     name: 'Hygge Café',
@@ -77,17 +89,7 @@ export const PLACES: Place[] = [
     },
   ],
   },
-  {
-    id: 'oob-cafe',
-    name: 'Out of Boredom',
-    category: 'matcha',
-    budget: '250-300',
-    hours: '11:00 AM – 9:00 PM',
-    description: 'A Japanese-inspired coffee and matcha spot in Doña Vicenta, suited for relaxed drinks and casual café visits.',
-    address: 'Out of boredom, Door 3, 2nd Floor, JTL Plaza Bldg, Doña Vicenta Dr, Doña Vicenta, Davao City, 8000 Davao del Sur',
-    image: oobCafe,
-    editorsPick: true,
-  },
+  
   {
     id: 'JH-Garden',
     name: 'JH Garden Matina',
