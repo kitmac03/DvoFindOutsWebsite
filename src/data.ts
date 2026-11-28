@@ -40,6 +40,11 @@ import WuCafe from './assets/WuCafe.png';
 import GingerCafe from './assets/GingerCafe.png';
 import ResetCafe from './assets/ResetCafe.png';
 import CoffeeMaybe from './assets/CoffeeMaybe.jpg';
+import Alkemi from './assets/Alkemi.png';
+import KisomAtelier from './assets/KisomAtelier.png';
+import KinnAndFriends from './assets/KinnAndFriends.png';
+import Mylk from './assets/Mylk.png';
+
 export const PLACES: Place[] = [
   {
     id: 'hygge-cafe',
@@ -621,6 +626,46 @@ export const PLACES: Place[] = [
     description: 'positioned as "a place for fresh starts", a coffee shop and café in Davao City that offers a cozy and casual interior suited for solo visits, hangouts, and groups, with Wi-Fi, charging outlets, restroom, takeout, and free street parking.',
     address: 'Reset Café, Juna Subdivision, Road 3-B, Cesario Street, Ecoland Dr, Talomo, Davao City',
     image: ResetCafe,
+},
+{
+    id: 'alkemi',
+    name: 'Alkemi -  Matcha & Juicery Bar',
+    category: 'matcha',
+    budget: '300',
+    hours: '11 AM - 11 PM',
+    description: 'a modern cafe and beverage spot known for Japanese matcha drinks, fresh juices, and DIY whisk-your-own matcha options',
+    address: 'Alkemi, Door #2, JLMC Building, J. Luna St, Poblacion District, Davao City, 8000 Davao del Sur',
+    image: Alkemi,
+},
+{
+    id: 'kisom-atelier',
+    name: 'KISOM Atelier',
+    category: 'matcha',
+    budget: '300',
+    hours: '8 AM - 10 PM',
+    description: 'Aspecialty matcha, tea, and coffee shop.',
+    address: 'KISOM Atelier, Unit 1A, DGGG Y10 Bldg, Corner Emilio Jacinto St, Poblacion District, Davao City, 8000 Davao del Sur',
+    image: KisomAtelier,
+},
+{
+    id: 'kinn-&-friends',
+    name: 'Kinn & Friends',
+    category: 'matcha',
+    budget: '150-200',
+    hours: '8 AM - 10 PM',
+    description: 'A 100% plant-based specialty coffee, matcha, and bakery cafe',
+    address: 'Kinn & Friends, Commercial Complex, Door 1&2 Bldg. III, Fuente Juan Luna, J. Luna St, Poblacion District, Davao City, 8000 Davao del Sur',
+    image: KinnAndFriends,
+},
+{
+    id: 'mylk',
+    name: 'MYLK',
+    category: 'matcha',
+    budget: '250',
+    hours: '7 AM - 9 PM',
+    description: 'A 100% plant-based micro coffee shop and neighborhood cafe, aside from that they also have treats and rice bowls',
+    address: 'MYLK, Values School Building, Marfori Heights, Ruby St, Poblacion District, Davao City, 8000 Davao del Sur',
+    image: Mylk,
 },
 {
     id: 'cafe-racer',
