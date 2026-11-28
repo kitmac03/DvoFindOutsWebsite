@@ -44,6 +44,10 @@ import Alkemi from './assets/Alkemi.png';
 import KisomAtelier from './assets/KisomAtelier.png';
 import KinnAndFriends from './assets/KinnAndFriends.png';
 import Mylk from './assets/Mylk.png';
+import ThirdyThird from './assets/ThirdyThird.png';
+import POC from './assets/POC.png';
+import OLO from './assets/OLO.jfif';
+import AokiMatcha from './assets/AokiMatcha.jfif';
 
 export const PLACES: Place[] = [
   {
@@ -666,6 +670,46 @@ export const PLACES: Place[] = [
     description: 'A 100% plant-based micro coffee shop and neighborhood cafe, aside from that they also have treats and rice bowls',
     address: 'MYLK, Values School Building, Marfori Heights, Ruby St, Poblacion District, Davao City, 8000 Davao del Sur',
     image: Mylk,
+},
+{
+    id: 'thirdy-third',
+    name: 'Thirdy Third',
+    category: 'matcha',
+    budget: '250-300',
+    hours: 'Mon-Thu: 11 AM - 9:30 PM | Fri-Sun: 11 AM - 10:30 PM',
+    description: 'A cozy little plant-based cafe that offers matcha drinks, coffee, pasta, and rice meals in a relaxed setting.',
+    address: 'Thirdy Third, Unit 5, Diamond Piazza, Lapu-Lapu St, Agdao, Poblacion District, Davao City, 8000 Davao del Sur',
+    image: ThirdyThird,
+},
+{
+    id: 'p.o.c',
+    name: 'P.O.C',
+    category: 'matcha',
+    budget: '250-300',
+    hours: '10 AM - 9 PM',
+    description: 'A specialty coffee and matcha café known for curated espresso drinks, Japanese matcha blends, and pastries.',
+    address: 'P.O.C, Unit 1, Segue Building Corner Marang Street, Tulip Dr, Barangay Matina Crossing, Talomo, Davao City, 8000 Davao del Sur',
+    image: POC,
+},
+{
+    id: 'olo',
+    name: 'OLO',
+    category: 'coffee',
+    budget: '150-200',
+    hours: '11 AM - 9 PM',
+    description: 'Aspecialty café and kissaten-style coffee spot tucked inside a quiet neighborhood that is known for its calm, laid-back atmosphere, the café blends specialty espresso and creative drinks with a refreshed, wood-accented interior and outdoor seating.',
+    address: 'OLO, Phase 1, 319, ecoland, 6 A st, Davao City, 8000 Davao del Sur',
+    image: OLO,
+},
+{
+    id: 'aoki-matcha',
+    name: 'Aoki Matcha',
+    category: 'matcha',
+    budget: '250',
+    hours: 'Mon-Sat: 10 AM - 12 MN | Closed on Sundays',
+    description: 'A matcha-focused cafe and coffee collaboration in Davao City, known for Japanese ceremonial-grade matcha, hojicha, and pastries.',
+    address: 'Aoki Matcha, DOOR #4, Cope Development Building, C. M. Recto St, Poblacion District, Davao City, 8000 Davao del Sur',
+    image: AokiMatcha,
 },
 {
     id: 'cafe-racer',
