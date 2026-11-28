@@ -39,7 +39,7 @@ import ManuCafe from './assets/ManuCafe.png';
 import WuCafe from './assets/WuCafe.png';
 import GingerCafe from './assets/GingerCafe.png';
 import ResetCafe from './assets/ResetCafe.png';
-
+import CoffeeMaybe from './assets/CoffeeMaybe.jpg';
 export const PLACES: Place[] = [
   {
     id: 'hygge-cafe',
@@ -601,6 +601,16 @@ export const PLACES: Place[] = [
     description: 'Serving coffee, pastries, and drinks in a cozy setting.',
     address: 'Ginger Café, Unit 4, WYA Building, Watusi St, Buhangin, Davao City, Davao del Sur',
     image: GingerCafe,
+},
+{
+    id: 'coffee-maybe',
+    name: 'Coffee Maybe',
+    category: 'coffee',
+    budget: '300',
+    hours: '11 AM - 10 PM',
+    description: 'Coffee, iced coffee specials, frappes, matcha drinks, non-coffee options. They also have meals, pasta, croffles, sandwiches, cookies, tiramisu cake, and other desserts.',
+    address: 'Coffee Maybe, 3J87+F58, Artiaga St, Poblacion District, Davao City, Davao del Sur',
+    image: CoffeeMaybe,
 },
 {
     id: 'reset-cafe',
