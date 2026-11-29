@@ -267,7 +267,7 @@ export default function PlaceCard({
               onClick={(e) => e.stopPropagation()}
               className="text-xs text-muted dark:text-d-muted mt-2 leading-relaxed hover:text-sage dark:hover:text-sage-light transition-colors cursor-pointer block"
             >
-              📍 {branch.address}
+               {branch.address}
 
               <span className="ml-1 text-sage dark:text-sage-light font-semibold">
                 ↗ Open in Google Maps

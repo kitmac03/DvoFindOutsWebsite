@@ -1,5 +1,5 @@
 import type { Place } from './types';
-import oobCafe from './assets/oob.png';
+import oobCafe from './assets/oobCafe.png';
 import prelayaCafe from './assets/cafe-prelaya.jfif';
 import headspaceCafe from './assets/headspace.jfif';
 import curbside from './assets/curbside.jfif';
@@ -48,6 +48,7 @@ import ThirdyThird from './assets/ThirdyThird.png';
 import POC from './assets/POC.png';
 import OLO from './assets/OLO.jfif';
 import AokiMatcha from './assets/AokiMatcha.jfif';
+import WhiskDavaoMatcha from './assets/WhiskDavaoMatcha.jfif';
 
 export const PLACES: Place[] = [
 
@@ -592,6 +593,16 @@ export const PLACES: Place[] = [
     description: 'a Japandi-inspired cafe in the Poblacion District of Davao City known for coffee, matcha, hojicha, and savory plates.',
     address: 'Manu Café, Artiaga St, Poblacion District, Davao City, 8000 Davao del Sur',
     image: ManuCafe,
+},
+{
+    id: 'whisk-davao-matcha',
+    name: 'Whisk Davao Matcha',
+    category: 'matcha',
+    budget: '300',
+    hours: '9 AM - 11 PM',
+    description: 'Matcha, Cacao & Coffee. Whisk began with a simple idea: to create a space where people could pause, reflect, and enjoy a well-crafted drink.',
+    address: 'Whisk Davao Matcha, 2nd Floor, Juna the compound, Tulip Dr, Talomo, Davao City, 8000 Davao del Sur',
+    image: WhiskDavaoMatcha,
 },
 {
     id: 'Wu-cafe',
