@@ -287,7 +287,7 @@ export default function PlaceCard({
       <div className="rounded-xl border border-border dark:border-d-border bg-sage-muted/40 dark:bg-d-surface p-4">
 
         <p className="text-sm font-semibold text-ink dark:text-d-text">
-          Main Location
+          
         </p>
 
         {/* Clickable Single Address */}
@@ -298,7 +298,7 @@ export default function PlaceCard({
           onClick={(e) => e.stopPropagation()}
           className="text-xs text-muted dark:text-d-muted mt-2 leading-relaxed hover:text-sage dark:hover:text-sage-light transition-colors cursor-pointer block"
         >
-          📍 {place.address}
+           {place.address}
 
           <span className="ml-1 text-sage dark:text-sage-light font-semibold">
             ↗ Open in Google Maps
