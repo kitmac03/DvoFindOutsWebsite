@@ -1,5 +1,5 @@
 import type { Place } from './types';
-import oobCafe from './assets/oobCafe.png';
+import oobCafe from './assets/oobCafe.jfif';
 import prelayaCafe from './assets/cafe-prelaya.jfif';
 import headspaceCafe from './assets/headspace.jfif';
 import curbside from './assets/curbside.jfif';
@@ -24,31 +24,32 @@ import tacoDash from './assets/taco-dash.jfif';
 import jgaa from './assets/jgaa.jfif';
 import delicakes from './assets/delicakes.jfif';
 import huckleberry from './assets/huckleberry.jfif';
-import fourthStreetCafe from './assets/fourthStreetCafe.png';
-import Ureshi from './assets/Ureshi.png';
+import fourthStreetCafe from './assets/fourthStreetCafe.jfif';
+import Ureshi from './assets/Ureshi.jfif';
 import BlankSpace from './assets/BlankSpace.jfif';
-import ALittleLately from './assets/ALittleLately.png';
-import Koncrete from './assets/Koncrete.png';
-import KntoCinco from './assets/KntoCinco.png';
-import MandatoryMatcha from './assets/MandatoryMatcha.png';
-import CafeRacer from './assets/CafeRacer.png';
-import Hortus from './assets/Hortus.png';
-import Konii from './assets/Konii.png';
-import ThirdSpace from './assets/ThirdSpace.png';
-import ManuCafe from './assets/ManuCafe.png';
-import WuCafe from './assets/WuCafe.png';
-import GingerCafe from './assets/GingerCafe.png';
-import ResetCafe from './assets/ResetCafe.png';
-import CoffeeMaybe from './assets/CoffeeMaybe.jpg';
-import Alkemi from './assets/Alkemi.png';
-import KisomAtelier from './assets/KisomAtelier.png';
-import KinnAndFriends from './assets/KinnAndFriends.png';
-import Mylk from './assets/Mylk.png';
-import ThirdyThird from './assets/ThirdyThird.png';
-import POC from './assets/POC.png';
+import ALittleLately from './assets/ALittleLately.jfif';
+import Koncrete from './assets/Koncrete.jfif';
+import KntoCinco from './assets/KntoCinco.jfif';
+import MandatoryMatcha from './assets/MandatoryMatcha.jfif';
+import CafeRacer from './assets/CafeRacer.jfif';
+import Hortus from './assets/Hortus.jfif';
+import Kanii from './assets/Kanii.jfif';
+import ThirdSpace from './assets/ThirdSpace.jfif';
+import ManuCafe from './assets/ManuCafe.jfif';
+import WuCafe from './assets/WuCafe.jfif';
+import GingerCafe from './assets/GingerCafe.jfif';
+import ResetCafe from './assets/ResetCafe.jfif';
+import CoffeeMaybe from './assets/CoffeeMaybe.jfif';
+import Alkemi from './assets/Alkemi.jfif';
+import KisomAtelier from './assets/KisomAtelier.jfif';
+import KinnAndFriends from './assets/KinnAndFriends.jfif';
+import Mylk from './assets/Mylk.jfif';
+import ThirdyThird from './assets/ThirdyThird.jfif';
+import POC from './assets/POC.jfif';
 import OLO from './assets/OLO.jfif';
 import AokiMatcha from './assets/AokiMatcha.jfif';
 import WhiskDavaoMatcha from './assets/WhiskDavaoMatcha.jfif';
+import SigCafe from './assets/SigCafe.jfif';
 
 export const PLACES: Place[] = [
 
@@ -540,7 +541,7 @@ export const PLACES: Place[] = [
     hours: 'Mon, Wed and Thurs 1pm to 9pm | Fri-Sun 2PM-10PM',
     description: 'A specialty coffee shop in Davao City that serves cold brew, matcha, and food in a cozy and minimalist setting.',
     address: 'Kanii Slow Bar, Emilio Jacinto Ext, Poblacion District, Davao City, Davao del Sur',
-    image: Konii,
+    image: Kanii,
 },
 {
     id: 'third-space',
@@ -723,6 +724,16 @@ export const PLACES: Place[] = [
     description: 'A matcha-focused cafe and coffee collaboration in Davao City, known for Japanese ceremonial-grade matcha, hojicha, and pastries.',
     address: 'Aoki Matcha, DOOR #4, Cope Development Building, C. M. Recto St, Poblacion District, Davao City, 8000 Davao del Sur',
     image: AokiMatcha,
+},
+{
+    id: 'sig-cafe',
+    name: 'Sig Cafe',
+    category: 'matcha',
+    budget: '250',
+    hours: 'Mon-Sun: 11 AM - 1 AM',
+    description: 'A cozy home-style coffee shop inspired by the Bisaya word "sige" (always). It blends a Korean-inspired Pinoy homey vibe with coffee, hearty meals, and resident cats that sometimes wander around.',
+    address: 'Sig Cafe, B.O, 46 Lacson St, Obrero, Davao City, 8000 Davao del Sur',
+    image: SigCafe,
 },
 {
     id: 'cafe-racer',
