@@ -728,8 +728,8 @@ export const PLACES: Place[] = [
 {
     id: 'sig-cafe',
     name: 'Sig Cafe',
-    category: 'matcha',
-    budget: '250',
+    category: 'coffee',
+    budget: '150-200',
     hours: 'Mon-Sun: 11 AM - 1 AM',
     description: 'A cozy home-style coffee shop inspired by the Bisaya word "sige" (always). It blends a Korean-inspired Pinoy homey vibe with coffee, hearty meals, and resident cats that sometimes wander around.',
     address: 'Sig Cafe, B.O, 46 Lacson St, Obrero, Davao City, 8000 Davao del Sur',
